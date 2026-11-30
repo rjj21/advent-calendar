@@ -1,7 +1,6 @@
 import {Routes, Route} from 'react-router-dom'
-import { HomePage, Calendar2024 } from './pages'
+import { HomePage, Calendar2024, Calendar2025, Calendar2026 } from './pages'
 import {Header} from './components'
-import Calendar2025 from './pages/calendars/2025/calendar2025';
 import { MathJaxContext } from 'better-react-mathjax';
 
 const App = () => {
@@ -12,6 +11,7 @@ const App = () => {
                     <Route path="/" element={<HomePage />} />
                     <Route path="/2024" element={<Calendar2024 />} />
                     <Route path="/2025" element={<Calendar2025 />} />
+                    <Route path="/2026" element={<Calendar2026 />} />
                 </Route>
             </Routes>
         </MathJaxContext>

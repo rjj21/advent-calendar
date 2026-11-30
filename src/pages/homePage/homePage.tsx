@@ -12,6 +12,7 @@ const HomePage = () => {
             <div className="flex flex-row gap-5">
                 <button className="h-16 w-32 text-2xl bg-blue-50 rounded-2xl" onClick={() => navigate("./2024")}>2024</button>
                 <button className="h-16 w-32 text-2xl bg-blue-50 rounded-2xl" onClick={() => navigate("./2025")}>2025</button>
+                <button className="h-16 w-32 text-2xl bg-blue-50 rounded-2xl" onClick={() => navigate("./2026")}>2026</button>
             </div>
         </div>
         </div>

@@ -70,7 +70,7 @@ export default {
         "ʒə sɥi la pʁəmjɛʁ kaz ʁɑ̃pli də ma ʁɑ̃ʒe",
         "53 95 49 3 10 74 53 90 5 8 90 T 75 99",
         "Ic eom on þæm ufeweardum rǣwe",
-        "11",
+        "⠠⠛⠁⠎⠑⠎⠞⠑⠤⠍⠁⠀⠎⠥⠃⠀⠥⠝⠀⠉⠕⠏⠁⠉",
         "12",
         "13",
         "14",

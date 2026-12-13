@@ -73,7 +73,7 @@ export default {
         "⠠⠛⠁⠎⠑⠎⠞⠑⠤⠍⠁⠀⠎⠥⠃⠀⠥⠝⠀⠉⠕⠏⠁⠉",
         "R zn zwqzxvmg gl gdl ivkgrovh",
         "Sayaberadadibarisanyangsamasepertiharikesembilan",
-        "14",
+        "𐑲 𐑨𐑥 𐑕𐑦𐑑𐑦𐑙 𐑭𐑯 𐑑𐑭𐑐 𐑝 𐑘𐑧𐑕𐑑𐑼𐑛𐑱",
         "15",
         "16",
         "17",

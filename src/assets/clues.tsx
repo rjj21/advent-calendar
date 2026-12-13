@@ -71,7 +71,7 @@ export default {
         "53 95 49 3 10 74 53 90 5 8 90 T 75 99",
         "Ic eom on þæm ufeweardum rǣwe",
         "⠠⠛⠁⠎⠑⠎⠞⠑⠤⠍⠁⠀⠎⠥⠃⠀⠥⠝⠀⠉⠕⠏⠁⠉",
-        "R zn zwqzxvmg gl gdl znksryrzmh",
+        "R zn zwqzxvmg gl gdl ivkgrovh",
         "Sayaberadadibarisanyangsamasepertiharikesembilan",
         "14",
         "15",

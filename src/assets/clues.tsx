@@ -76,7 +76,7 @@ export default {
         "𐑲 𐑨𐑥 𐑕𐑦𐑑𐑦𐑙 𐑭𐑯 𐑑𐑭𐑐 𐑝 𐑘𐑧𐑕𐑑𐑼𐑛𐑱",
         "444 0 7777 44 2 777 33 0 2 0 3 444 2 4 666 66 2 555 0 9 444 8 44 0 7777 33 888 33 66 0 33 444 4 44 8 0 2 66 3 0 66 444 66 33",
         "^tz%xmtzqi%pst|%|mjwj%N%lt%fqwjfi~3%Ymjwj%fwj%st%wjuynqjx%ns%htqzrs%y|t",
-        "17",
+        "TaGeTbIrGeDyTmPoFrTmTmPtGePoFrAuGeTbAtBiPoPbTbOsTaTbPtBi",
         "18",
         "19",
         "20",

@@ -78,7 +78,7 @@ export default {
         "^tz%xmtzqi%pst|%|mjwj%N%lt%fqwjfi~3%Ymjwj%fwj%st%wjuynqjx%ns%htqzrs%y|t",
         "TaGeTbIrGeDyTmPoFrTmTmPtGePoFrAuGeTbAtBiPoPbTbOsTaTbPtBi",
         "0e20 0e4f 20 74 0e2c 0e4f 20 0e52 0e40 0433 0e54 0e23 20 0e23 0452 0e04 0433 0454 20 0e04 20 03c2 0e4f 6c 0e22 0e53 0e20",
-        "19",
+        "mi lon poka anpa",
         "20",
         "21",
         "22",

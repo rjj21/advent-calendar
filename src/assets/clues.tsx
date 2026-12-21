@@ -79,7 +79,7 @@ export default {
         "TaGeTbIrGeDyTmPoFrTmTmPtGePoFrAuGeTbAtBiPoPbTbOsTaTbPtBi",
         "0e20 0e4f 20 74 0e2c 0e4f 20 0e52 0e40 0433 0e54 0e23 20 0e23 0452 0e04 0433 0454 20 0e04 20 03c2 0e4f 6c 0e22 0e53 0e20",
         "mi lon poka anpa",
-        "20",
+        "Sdr ibo wtn eew teb mai",
         "21",
         "22",
         "23",
